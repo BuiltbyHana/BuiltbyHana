@@ -14,11 +14,10 @@ I'm an Information Systems student with a strong foundation in integrating techn
 
 ---
 
-## Project Roadmap (Easy to Advanced)
+## Project Roadmap 
 
 Here are project ideas (some complete, others in progress or planned) that reflect my learning journey and showcase my growing skills:
 
-### Beginner Projects
 - **Student Grade Tracker**  
   A simple app that allows users to enter and view student grades. Built with Python and SQLite.
   
@@ -28,7 +27,6 @@ Here are project ideas (some complete, others in progress or planned) that refle
 - **Basic CRUD To-Do App**  
   Task manager using Node.js, Express, and MongoDB with full Create, Read, Update, and Delete functionality.
 
-### Intermediate Projects
 - **Inventory Management System**  
   A web application for tracking stock levels, suppliers, and orders. Tech stack: React, Express, PostgreSQL.
 
@@ -38,7 +36,6 @@ Here are project ideas (some complete, others in progress or planned) that refle
 - **REST API for Student Records**  
   Backend API built with Express.js, integrated with PostgreSQL, complete with authentication and documentation.
 
-### Advanced Projects
 - **Data Pipeline for Business Analytics**  
   A system that extracts, transforms, and loads (ETL) data from various sources into a PostgreSQL data warehouse. Includes data visualization with a BI tool (e.g., Tableau or Power BI).
 
@@ -50,22 +47,6 @@ Here are project ideas (some complete, others in progress or planned) that refle
 
 ---
 
-## Certifications & Courses
-
-- [Certification Name], [Issuing Organization]  
-  *(e.g., Google IT Support Professional – Coursera)*  
-- [Course Name], [University or Platform]  
-  *(e.g., Data Analytics for Business – edX)*
-
----
-
-## Achievements
-
-- Dean’s List – [University Name], [Years]
-- Finalist – [Hackathon/Case Competition Name], [Year]
-- Contributor – Open Source Project: [Name](GitHub URL or website)
-
----
 
 ## GitHub Stats
 
